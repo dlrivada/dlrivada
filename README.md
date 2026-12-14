@@ -1,6 +1,6 @@
 # David Lozano Rivada
 
-**Tech Leader & Software Architect**
+**Software Architect & Tech Lead · .NET/C#**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dlrivada/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/dlrivada)
@@ -9,11 +9,13 @@
 
 ## About Me
 
-Software Architect and Tech Leader with over 30 years of experience designing, building and leading technology projects. I wrote my first lines of code at age 10, and that spark never went out — three decades later I still get the same thrill from solving hard problems and pushing the boundaries of what software can do.
+Software Architect and Tech Lead (.NET/C#) with over 30 years in software. I wrote my first lines of code at age 10, and I still enjoy hard problems as much as I did then.
 
-I'm driven by an insatiable curiosity for technology and a genuine desire to make things better. That energy has taken me through companies like Microsoft, Telefonica, Orange, BNP Paribas and Mediaset, where I've always sought the most challenging projects and the sharpest teams. Every new stack, every new paradigm is an opportunity to grow — and I've never stopped learning.
+My career has taken me through projects for Microsoft, Telefonica, Orange, BNP Paribas and Mediaset. Most recently I was Software Architect & Tech Lead at [Alicunde](https://www.alicunde.com/), leading a team of 8 on an IoT fleet-management platform. Before that, 7 years at Jazzplat (Orange group), where I led a team of 10 and replaced a legacy monolith with a NestJS/DDD/CQRS platform, module by module.
 
-Currently at [Alicunde](https://www.alicunde.com/), leading development teams and designing scalable architectures for international clients. I'm passionate about clean architecture, domain-driven design, and building frameworks that help developers write resilient software. In my spare time, I maintain **Encina**, an open-source .NET framework for Railway Oriented Programming.
+Since September 2024 I've been building **Encina** full time: an open-source .NET 10 toolkit for regulation-ready applications, built on Railway Oriented Programming and CQRS. I care about clean architecture, domain-driven design, documented decisions (ADRs) and architecture rules that fail in CI, not in a wiki.
+
+Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ---
 
@@ -211,15 +213,15 @@ Currently at [Alicunde](https://www.alicunde.com/), leading development teams an
 
 ---
 
-## Featured Projects
+## Featured Project
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td valign="top">
 
 ### [Encina](https://github.com/dlrivada/Encina)
 
-Build resilient .NET applications with **Railway Oriented Programming**. A comprehensive framework providing explicit error handling, messaging patterns (Outbox, Inbox, Saga), multi-provider support, and full observability.
+Build regulation-ready .NET 10 applications with **Railway Oriented Programming** and CQRS: explicit error handling, compliance out of the box, reliable messaging and full observability.
 
 ![C#](https://img.shields.io/badge/C%23_14-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -227,27 +229,12 @@ Build resilient .NET applications with **Railway Oriented Programming**. A compr
 
 **Key features:**
 
-- `Either<Error, T>` for explicit, composable error handling
-- 13 database providers (EF Core, Dapper, ADO.NET, MongoDB)
-- Outbox, Inbox, Saga & Scheduled Messages patterns
-- OpenTelemetry, caching, validation, multi-tenancy
-- 13,000+ tests across 7 test types
-
-</td>
-<td width="40%" valign="top">
-
-### [SimpleMediator](https://github.com/dlrivada/SimpleMediator)
-
-A lightweight mediator abstraction for .NET applications built on functional programming principles.
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Highlights:**
-
-- Explicit request/response contracts
-- LanguageExt integration
-- Composable pipeline behaviors
-- Minimal footprint
+- `Either<EncinaError, T>` for explicit, composable error handling, with CQRS and pipeline behaviors
+- Compliance out of the box: GDPR, NIS2, EU AI Act; ABAC security; PII masking
+- 10 database providers (ADO.NET, Dapper, EF Core, MongoDB)
+- Outbox/Inbox messaging, event sourcing (Marten), sharding, CDC
+- OpenTelemetry observability, multi-tenancy, caching
+- 107 packages, 45 ADRs, architecture tests in CI
 
 </td>
 </tr>
