@@ -381,12 +381,12 @@ Build regulation-ready .NET 10 applications with **Railway Oriented Programming*
 - Developed **virtual reality applications** for robotics, e-commerce, and architecture
 - Contributed to projects for **Microsoft, Telefonica, BNP Paribas, Mediaset**
 
-### Certifications
+### Certifications & Training
 
 ![Microsoft](https://img.shields.io/badge/MCSA_Web_Applications-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
 ![Microsoft](https://img.shields.io/badge/Microsoft_Specialist_HTML5%2C_JavaScript_%26_CSS3-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
 ![Microsoft](https://img.shields.io/badge/MCP-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_CCNA_training-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
 ---
 
