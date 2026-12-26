@@ -39,6 +39,11 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![F#](https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![XSLT](https://img.shields.io/badge/XSLT-333?style=flat-square)
+![Qlik Script](https://img.shields.io/badge/Qlik_Script-009848?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-333?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
@@ -56,6 +61,23 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![LanguageExt](https://img.shields.io/badge/LanguageExt-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Web API](https://img.shields.io/badge/ASP.NET_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WCF](https://img.shields.io/badge/WCF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Xamarin.Forms](https://img.shields.io/badge/Xamarin.Forms-3498DB?style=flat-square)
+![.NET Aspire](https://img.shields.io/badge/.NET_Aspire-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white)
+![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square)
+![Knockout](https://img.shields.io/badge/Knockout-333?style=flat-square)
+![Highcharts](https://img.shields.io/badge/Highcharts-333?style=flat-square)
+![Pug](https://img.shields.io/badge/Pug-333?style=flat-square)
+![MediatR](https://img.shields.io/badge/MediatR-333?style=flat-square)
+![AutoMapper](https://img.shields.io/badge/AutoMapper-333?style=flat-square)
+![Scrutor](https://img.shields.io/badge/Scrutor-333?style=flat-square)
+![Autofac](https://img.shields.io/badge/Autofac-333?style=flat-square)
+![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=flat-square)
 
 </td>
 </tr>
@@ -70,6 +92,10 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Marten](https://img.shields.io/badge/Marten-333?style=flat-square)
 ![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![Entity Framework 6](https://img.shields.io/badge/Entity_Framework_6-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![LINQ to SQL](https://img.shields.io/badge/LINQ_to_SQL-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+![ODBC / OLE DB](https://img.shields.io/badge/ODBC_%2F_OLE_DB-333?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
@@ -131,6 +157,14 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-2560E0?style=flat-square)
+![Team Foundation Server](https://img.shields.io/badge/Team_Foundation_Server-5C2D91?style=flat-square)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square)
+![Office 365](https://img.shields.io/badge/Office_365-D83B01?style=flat-square)
+![Swagger / NSwag](https://img.shields.io/badge/Swagger_%2F_NSwag-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Compodoc](https://img.shields.io/badge/Compodoc-333?style=flat-square)
+![DataGrip](https://img.shields.io/badge/DataGrip-000?style=flat-square&logo=datagrip&logoColor=white)
 
 </td>
 <td valign="top" width="50%">
@@ -144,6 +178,26 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![BenchmarkDotNet](https://img.shields.io/badge/BenchmarkDotNet-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white)
 ![CodeQL](https://img.shields.io/badge/CodeQL-181717?style=flat-square&logo=github&logoColor=white)
+![NUnit](https://img.shields.io/badge/NUnit-333?style=flat-square)
+![MSTest](https://img.shields.io/badge/MSTest-333?style=flat-square)
+![Moq](https://img.shields.io/badge/Moq-333?style=flat-square)
+![NSubstitute](https://img.shields.io/badge/NSubstitute-333?style=flat-square)
+![FluentAssertions](https://img.shields.io/badge/FluentAssertions-333?style=flat-square)
+![FsCheck](https://img.shields.io/badge/FsCheck-333?style=flat-square)
+![Stryker.NET](https://img.shields.io/badge/Stryker.NET-E74C3C?style=flat-square)
+![Verify](https://img.shields.io/badge/Verify-333?style=flat-square)
+![bUnit](https://img.shields.io/badge/bUnit-333?style=flat-square)
+![NBomber](https://img.shields.io/badge/NBomber-333?style=flat-square)
+![Artillery](https://img.shields.io/badge/Artillery-333?style=flat-square)
+![Gherkin](https://img.shields.io/badge/Gherkin-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square)
+![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
+![Husky](https://img.shields.io/badge/Husky-333?style=flat-square)
 
 </td>
 </tr>
@@ -158,6 +212,12 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Hangfire](https://img.shields.io/badge/Hangfire-333?style=flat-square)
 ![Quartz.NET](https://img.shields.io/badge/Quartz.NET-333?style=flat-square)
 ![FluentValidation](https://img.shields.io/badge/FluentValidation-333?style=flat-square)
+![Serilog](https://img.shields.io/badge/Serilog-333?style=flat-square)
+![Seq](https://img.shields.io/badge/Seq-333?style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-333?style=flat-square)
+![Jaeger](https://img.shields.io/badge/Jaeger-333?style=flat-square)
+![Health Checks](https://img.shields.io/badge/Health_Checks-333?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
@@ -171,6 +231,9 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![EU AI Act](https://img.shields.io/badge/EU_AI_Act-333?style=flat-square)
 ![PII masking](https://img.shields.io/badge/PII_masking-333?style=flat-square)
 ![Crypto-shredding](https://img.shields.io/badge/Crypto--shredding-333?style=flat-square)
+![OAuth 2.0 / JWT](https://img.shields.io/badge/OAuth_2.0_%2F_JWT-333?style=flat-square)
+![ASP.NET Identity](https://img.shields.io/badge/ASP.NET_Identity-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Passport](https://img.shields.io/badge/Passport-333?style=flat-square)
 
 </td>
 </tr>
@@ -185,6 +248,11 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![ETL Pipelines](https://img.shields.io/badge/ETL_Pipelines-333?style=flat-square)
 ![Excel / VBA](https://img.shields.io/badge/Excel_%2F_VBA-217346?style=flat-square)
 ![Big Data](https://img.shields.io/badge/Big_Data-333?style=flat-square)
+![SQL Server Reporting Services](https://img.shields.io/badge/SQL_Server_Reporting_Services-CC2927?style=flat-square)
+![SSAS](https://img.shields.io/badge/SSAS-CC2927?style=flat-square)
+![Business Objects](https://img.shields.io/badge/Business_Objects-333?style=flat-square)
+![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-333?style=flat-square)
+![Incremental Loads](https://img.shields.io/badge/Incremental_Loads-333?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
@@ -209,6 +277,9 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![XML](https://img.shields.io/badge/XML-333?style=flat-square)
 ![IoT](https://img.shields.io/badge/IoT-333?style=flat-square)
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Telematics APIs](https://img.shields.io/badge/Telematics_APIs-333?style=flat-square)
+![FTP / File Exchange](https://img.shields.io/badge/FTP_%2F_File_Exchange-333?style=flat-square)
+![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)
 
 </td>
 <td valign="top" width="50%">
@@ -233,6 +304,10 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Neural Networks](https://img.shields.io/badge/Neural_Networks-333?style=flat-square)
 ![Expert Systems](https://img.shields.io/badge/Expert_Systems-333?style=flat-square)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
+![Code Generation (T4, CodeSmith)](https://img.shields.io/badge/Code_Generation_%28T4%2C_CodeSmith%29-333?style=flat-square)
+![CSLA .NET](https://img.shields.io/badge/CSLA_.NET-333?style=flat-square)
+![ANTLR](https://img.shields.io/badge/ANTLR-333?style=flat-square)
+![Win32 / NativeAOT](https://img.shields.io/badge/Win32_%2F_NativeAOT-333?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
@@ -246,6 +321,34 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Maya](https://img.shields.io/badge/Maya-37A5CC?style=flat-square&logo=autodeskmaya&logoColor=white)
 ![3D Studio](https://img.shields.io/badge/3D_Studio-333?style=flat-square)
 ![POV-Ray](https://img.shields.io/badge/POV--Ray-333?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### Contact Centre & Enterprise Systems
+
+![Avaya](https://img.shields.io/badge/Avaya-DA291C?style=flat-square)
+![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-333?style=flat-square)
+![PeopleSoft](https://img.shields.io/badge/PeopleSoft-333?style=flat-square)
+![Altitude](https://img.shields.io/badge/Altitude-333?style=flat-square)
+![Siebel](https://img.shields.io/badge/Siebel-333?style=flat-square)
+![Televantage](https://img.shields.io/badge/Televantage-333?style=flat-square)
+![Speech Recognition / IVR](https://img.shields.io/badge/Speech_Recognition_%2F_IVR-333?style=flat-square)
+![Workforce Management](https://img.shields.io/badge/Workforce_Management-333?style=flat-square)
+
+</td>
+<td valign="top" width="50%">
+
+### Embedded, Media & Devices
+
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-333?style=flat-square)
+![Professional Video Hardware](https://img.shields.io/badge/Professional_Video_Hardware-333?style=flat-square)
+![Broadcast TV](https://img.shields.io/badge/Broadcast_TV-333?style=flat-square)
+![Access Control Systems](https://img.shields.io/badge/Access_Control_Systems-333?style=flat-square)
+![Windows Mobile](https://img.shields.io/badge/Windows_Mobile-333?style=flat-square)
+![Vehicle Telematics](https://img.shields.io/badge/Vehicle_Telematics-333?style=flat-square)
 
 </td>
 </tr>
@@ -278,6 +381,15 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![SOA](https://img.shields.io/badge/SOA-333?style=flat-square)
 ![UML](https://img.shields.io/badge/UML-333?style=flat-square)
 ![Agile / Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-333?style=flat-square)
+![Anti-Corruption Layer](https://img.shields.io/badge/Anti--Corruption_Layer-333?style=flat-square)
+![Contract-first APIs](https://img.shields.io/badge/Contract--first_APIs-333?style=flat-square)
+![Repository / Unit of Work](https://img.shields.io/badge/Repository_%2F_Unit_of_Work-333?style=flat-square)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-333?style=flat-square)
+![Idempotency](https://img.shields.io/badge/Idempotency-333?style=flat-square)
+![Feature Folders](https://img.shields.io/badge/Feature_Folders-333?style=flat-square)
+![Property-based Testing](https://img.shields.io/badge/Property--based_Testing-333?style=flat-square)
+![Mutation Testing](https://img.shields.io/badge/Mutation_Testing-333?style=flat-square)
+![Load Testing](https://img.shields.io/badge/Load_Testing-333?style=flat-square)
 
 <details>
 <summary><b>Legacy &amp; Early Career</b> — the tools I grew up with</summary>
@@ -297,7 +409,7 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![Lotus 1-2-3](https://img.shields.io/badge/Lotus_1--2--3-333?style=flat-square)
 ![dBase III / IV](https://img.shields.io/badge/dBase_III_%2F_IV-333?style=flat-square)
 ![Clipper](https://img.shields.io/badge/Clipper-333?style=flat-square)
-![Pascal](https://img.shields.io/badge/Pascal-333?style=flat-square)
+![Turbo Pascal](https://img.shields.io/badge/Turbo_Pascal-333?style=flat-square)
 ![COBOL](https://img.shields.io/badge/COBOL-333?style=flat-square)
 ![Oberon](https://img.shields.io/badge/Oberon-333?style=flat-square)
 ![ASM x86](https://img.shields.io/badge/ASM_x86-333?style=flat-square)
@@ -308,6 +420,19 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![CGI in C](https://img.shields.io/badge/CGI_in_C-333?style=flat-square)
 ![Dreamweaver](https://img.shields.io/badge/Dreamweaver-333?style=flat-square)
 ![Flash / ActionScript](https://img.shields.io/badge/Flash_%2F_ActionScript-333?style=flat-square)
+![ASP.NET WebForms](https://img.shields.io/badge/ASP.NET_WebForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Microsoft DNA](https://img.shields.io/badge/Microsoft_DNA-333?style=flat-square)
+![Vignette](https://img.shields.io/badge/Vignette-333?style=flat-square)
+![Tcl/Tk](https://img.shields.io/badge/Tcl%2FTk-333?style=flat-square)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Gtk+](https://img.shields.io/badge/Gtk%2B-7FE719?style=flat-square&logo=gtk&logoColor=black)
+![Visual SourceSafe](https://img.shields.io/badge/Visual_SourceSafe-333?style=flat-square)
+![Rational Rose](https://img.shields.io/badge/Rational_Rose-333?style=flat-square)
+![Windows Vista Gadgets](https://img.shields.io/badge/Windows_Vista_Gadgets-333?style=flat-square)
+![BeOS](https://img.shields.io/badge/BeOS-333?style=flat-square)
+![QNX](https://img.shields.io/badge/QNX-333?style=flat-square)
+![ZX Spectrum](https://img.shields.io/badge/ZX_Spectrum-333?style=flat-square)
+![Amstrad CPC 464](https://img.shields.io/badge/Amstrad_CPC_464-333?style=flat-square)
 
 </details>
 
@@ -323,6 +448,10 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 - Huge, intricate `.bat` files, and CGI programs in C bringing the first websites to life.
 - 3D before it was easy (POV-Ray, Maya, 3D Studio), and games with Unity and Unreal.
 - Microcontrollers, Arduino and Raspberry Pi.
+- A compiler written step by step in C#, emitting assembly, with a learning notebook alongside.
+- A toy language with an ANTLR grammar, and Pong three times over with MonoGame.
+- "Modern retro-programming" in C#: ten low-level mini-projects with Win32 and NativeAOT.
+- BeOS and QNX, as a user.
 
 </details>
 
@@ -375,11 +504,68 @@ Build regulation-ready .NET 10 applications with **Railway Oriented Programming*
 ## Career Highlights
 
 - **30+ years** in software development, from C/C++ to .NET 10
+- **17+ years** leading and coordinating teams, at work and as a volunteer
 - Led architecture and development for **fleet management systems** serving international clients
 - Built **pioneering CRM SaaS** solutions for Telefonica (one of the first in Spain)
 - Designed **BI dashboards and ETL pipelines** at Orange/Jazzplat
 - Developed **virtual reality applications** for robotics, e-commerce, and architecture
 - Contributed to projects for **Microsoft, Telefonica, BNP Paribas, Mediaset**
+
+<details>
+<summary><b>The longer version</b> — things I've built, year by year</summary>
+
+- **2024 · IoT fleet-management platform.** A modular monolith organised by feature and ready to be split: 113 feature modules and 2,600+ automated tests by September 2024. Replaced a production API from its Swagger alone (200 routes, 318 operations), with the contract as the source of truth. One Azure Function per telematics provider behind a façade, translating six providers into one common model. SonarQube and OWASP ZAP in the pipelines.
+- **2024 · Hiring by pull request.** Designed the take-home test for candidates: delivered as a pull request and reviewed in writing against published criteria.
+- **2023 · Strangling a monolith.** Led a team of 10 replacing a five-year-old JavaScript/MongoDB monolith module by module. Each module was validated with its real users before the old one was switched off. Done in a little over a year, with no service interruption. Then a hexagonal NestJS prototype (CQRS, `Result`/`Option`, Jest, load tests) that became the base of the next version.
+- **2021–2022 · BI for a telecom's technical service.** About thirty Qlik Sense apps in two layers (extraction with incremental loads, presentation on top), with 138 metrics defined once, in a shared sheet. ETL from more than ten sources: Oracle, SQL Server, MySQL, MariaDB, MongoDB, BMC Remedy, Avaya, PeopleSoft, CRMs and files. Reporting moved to its own read model, so reports stopped taking down operational systems.
+- **2017 · DDD inside a legacy WebForms site.** A domain model with State, Chain of Responsibility and Specification inside a 460-page site, with the business rules taken from talking to users and written as tests: the first tests that codebase had. Plus a reporting REST API that served every report as HTML, CSV, JSON, XML or a live Excel template, with permissions and query auditing.
+- **2013 · Years of history in one day.** Migrated a source repository from Visual SourceSafe to TFS in the cloud with its full history: more than 700 versions, each with its original author and date.
+- **2008–2013 · An international NGO.** Normalised a donor database after years of unstructured data, which made reliable queries, data mining and reporting possible. CRM, ERP, intranet and e-learning rollouts, and a project-management system for development cooperation.
+- **2007 · Nine brands, one application.** An ASP.NET 2.0 extranet that chose brand and theme from the host name of each request: multi-tenancy before we called it that. Business objects with CSLA, generated code kept apart from hand-written code in partial classes, and a handover document that explained what not to touch.
+- **2007 · Dashboards on the desktop.** A Windows Vista sidebar gadget with sales, budget and forecast by region for Microsoft executives, built with XML and XSLT. Also the Microsoft sites for small businesses and for Windows Mobile.
+- **2006–2007 · R&D project lead, team of 6.** Embedded systems with professional video and fibre hardware for TV production and archive, access-control systems, and CRM deployments with speech-recognition telephony.
+- **2005–2006 · Broadcast R&D.** Tools for camera-control operators and for producing the weather segments of a national TV network, driving professional video hardware.
+- **2003–2004 · Security coordination.** A system to coordinate security resources nationwide, with a bidirectional server that integrated alarm panels from different manufacturers.
+- **2002–2003 · CRM for a telecom.** Onyx CRM for Telefonica: COM+ components in Visual Basic and C/C++, T-SQL, integration with Exchange 2000, LDAP and SOAP, PDAs and mobiles, and the move to .NET.
+- **2000–2001 · Banking group IT.** Three new networks for 120+ machines, disaster protocols and attack drills between sites, portals and intranets, and a debt-collection platform used by 150+ agents and 50 entities.
+- **1999–2000 · Virtual reality.** User–machine interaction APIs for real-time 3D when it was still raw: a bid to teleoperate a spacecraft-repair robot in zero gravity, e-commerce in VR, and the simulation of a headquarters under construction.
+- **1999 · Saying it can't be done.** Months prototyping a digital linguistic atlas of Spanish, until the professor and I agreed that the technology of 1999 could not deliver phonetic search and variant mapping. Today it would be feasible.
+
+</details>
+
+<details>
+<summary><b>Domains</b> — the businesses I've had to understand</summary>
+
+- Contact-centre operations and workforce management: shifts, attendance, incentives, quality.
+- Telecom technical support: incidents, repeat calls, deadlines, wholesale-network escalations, churn.
+- Business intelligence and ETL for management reporting.
+- International development cooperation: calls for proposals, awards, financial tracking.
+- Fleet and machinery management with telemetry.
+- Broadcast and professional video.
+- Consumer credit, banking portals and debt collection.
+- Security and alarm monitoring.
+- Retail and point of sale.
+
+</details>
+
+---
+
+## How I Work
+
+- Architecture decisions are written down as ADRs, and the rules that matter are tests that fail in CI.
+- Code review in two passes: machines for style (linters, analysers, AI), people for architecture, test quality, decisions and root causes.
+- Pair programming with whoever joins the team, from a week to two months.
+- Business rules come from talking to users, and get written as tests.
+- Contract first: the OpenAPI document is the source of truth, with the frontend built against mocks.
+- Leave things written, without over-documenting. From a handover document I wrote in 2007: "over-documentation has been avoided, so as not to insult the intelligence of the programmer reading the code."
+
+---
+
+## Beyond Code
+
+- **11 years as a scout leader and camp director.** Camps for 100+ people with no facilities, in remote villages, coordinated with town councils, regional governments, the Guardia Civil and mountain rescue. Everything planned and evaluated in writing, which is where my blameless retrospectives come from.
+- **5 years in Civil Protection** as resources coordinator, working with local police and firefighters in emergencies.
+- **Red Cross radio operator** at a provincial control centre: short messages, confirm what you received, one shared vocabulary. The same discipline I apply today to contracts between services.
 
 ### Certifications & Training
 
