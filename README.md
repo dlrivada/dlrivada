@@ -306,7 +306,7 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
 ![Code Generation (T4, CodeSmith)](https://img.shields.io/badge/Code_Generation_%28T4%2C_CodeSmith%29-333?style=flat-square)
 ![CSLA .NET](https://img.shields.io/badge/CSLA_.NET-333?style=flat-square)
-![ANTLR](https://img.shields.io/badge/ANTLR-333?style=flat-square)
+![Irony](https://img.shields.io/badge/Irony-333?style=flat-square)
 ![Win32 / NativeAOT](https://img.shields.io/badge/Win32_%2F_NativeAOT-333?style=flat-square)
 
 </td>
@@ -449,8 +449,8 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 - 3D before it was easy (POV-Ray, Maya, 3D Studio), and games with Unity and Unreal.
 - Microcontrollers, Arduino and Raspberry Pi.
 - A compiler written step by step in C#, emitting assembly, with a learning notebook alongside.
-- A toy language with an ANTLR grammar, and Pong three times over with MonoGame.
-- "Modern retro-programming" in C#: ten low-level mini-projects with Win32 and NativeAOT.
+- A toy Rust-like language, with a grammar written in C# on top of Irony.
+- On my list: ten low-level mini-projects in modern C# (PE parser, disk explorer, emulator, bare-metal boot).
 - BeOS and QNX, as a user.
 
 </details>
