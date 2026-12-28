@@ -493,11 +493,12 @@ Build regulation-ready .NET 10 applications with **Railway Oriented Programming*
 <a href="https://github.com/dlrivada">
 <img height="160" src="https://github-stats-extended.vercel.app/api?username=dlrivada&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true" />
 </a>
-<a href="https://github.com/dlrivada">
-<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dlrivada&layout=compact&theme=default&hide_border=true&langs_count=8" />
-</a>
 
 <sub>The grade ranks public activity and popularity on GitHub (commits, pull requests, issues, reviews, stars and followers). It is not a measure of code quality or security.</sub>
+
+<a href="https://github.com/dlrivada">
+<img src="./cards/languages.svg" alt="Languages in my repositories" />
+</a>
 
 </div>
 

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="478" viewBox="0 0 467 478" role="img" aria-labelledby="t d">
+<title id="t">Languages in my repositories</title>
+<desc id="d">public + private · 368 repositories · 62 languages. Each number is how many repositories contain code in that language. C# 234, HTML 147, CSS 111, JavaScript 100, ASP.NET 66, Dockerfile 25, TSQL 16, C++ 14, PowerShell 14, Gherkin 14, Batchfile 13, ASP 13, C 12, TypeScript 12, Python 12, Shell 12, Visual Basic .NET 8, PHP 8, Makefile 7, XSLT 7, Assembly 6, Pascal 5, SCSS 5, Perl 5, Classic ASP 4, Rich Text Format 4, Smalltalk 4, Jupyter Notebook 4, VBScript 4, Lua 3, HLASM 3, Java 3, BitBake 3, Go Template 2, CMake 2, Procfile 2, PostScript 1, Smarty 1, Rez 1, 1C Enterprise 1, Ruby 1, Vue 1, HLSL 1, Yacc 1, F# 1, Vim Snippet 1, ASL 1, ANTLR 1, HCL 1, Objective-C++ 1, Go 1, IDL 1, sed 1, ActionScript 1, Lex 1, NASL 1, Groff 1, Awk 1, Pug 1, BASIC 1, Scheme 1, Vim Script 1</desc>
+<style>.h{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#2f80ed}.s{font:400 11px 'Segoe UI',Ubuntu,Sans-Serif;fill:#6a737d}.l{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#434d58}.v{font-weight:600}</style>
+<rect x="0.5" y="0.5" rx="4.5" width="466" height="477" fill="#fffefe"/>
+<text class="h" x="25" y="33">Languages in my repositories</text>
+<text class="s" x="25" y="50">public + private · 368 repositories · 62 languages</text>
+<g class="l">
+<text x="25" y="76">C# <tspan class="v">234</tspan></text>
+<text x="164" y="76">HTML <tspan class="v">147</tspan></text>
+<text x="303" y="76">CSS <tspan class="v">111</tspan></text>
+<text x="25" y="94">JavaScript <tspan class="v">100</tspan></text>
+<text x="164" y="94">ASP.NET <tspan class="v">66</tspan></text>
+<text x="303" y="94">Dockerfile <tspan class="v">25</tspan></text>
+<text x="25" y="112">TSQL <tspan class="v">16</tspan></text>
+<text x="164" y="112">C++ <tspan class="v">14</tspan></text>
+<text x="303" y="112">PowerShell <tspan class="v">14</tspan></text>
+<text x="25" y="130">Gherkin <tspan class="v">14</tspan></text>
+<text x="164" y="130">Batchfile <tspan class="v">13</tspan></text>
+<text x="303" y="130">ASP <tspan class="v">13</tspan></text>
+<text x="25" y="148">C <tspan class="v">12</tspan></text>
+<text x="164" y="148">TypeScript <tspan class="v">12</tspan></text>
+<text x="303" y="148">Python <tspan class="v">12</tspan></text>
+<text x="25" y="166">Shell <tspan class="v">12</tspan></text>
+<text x="164" y="166">VB.NET <tspan class="v">8</tspan></text>
+<text x="303" y="166">PHP <tspan class="v">8</tspan></text>
+<text x="25" y="184">Makefile <tspan class="v">7</tspan></text>
+<text x="164" y="184">XSLT <tspan class="v">7</tspan></text>
+<text x="303" y="184">Assembly <tspan class="v">6</tspan></text>
+<text x="25" y="202">Pascal <tspan class="v">5</tspan></text>
+<text x="164" y="202">SCSS <tspan class="v">5</tspan></text>
+<text x="303" y="202">Perl <tspan class="v">5</tspan></text>
+<text x="25" y="220">Classic ASP <tspan class="v">4</tspan></text>
+<text x="164" y="220">Rich Text Format <tspan class="v">4</tspan></text>
+<text x="303" y="220">Smalltalk <tspan class="v">4</tspan></text>
+<text x="25" y="238">Jupyter <tspan class="v">4</tspan></text>
+<text x="164" y="238">VBScript <tspan class="v">4</tspan></text>
+<text x="303" y="238">Lua <tspan class="v">3</tspan></text>
+<text x="25" y="256">HLASM <tspan class="v">3</tspan></text>
+<text x="164" y="256">Java <tspan class="v">3</tspan></text>
+<text x="303" y="256">BitBake <tspan class="v">3</tspan></text>
+<text x="25" y="274">Go Template <tspan class="v">2</tspan></text>
+<text x="164" y="274">CMake <tspan class="v">2</tspan></text>
+<text x="303" y="274">Procfile <tspan class="v">2</tspan></text>
+<text x="25" y="292">PostScript <tspan class="v">1</tspan></text>
+<text x="164" y="292">Smarty <tspan class="v">1</tspan></text>
+<text x="303" y="292">Rez <tspan class="v">1</tspan></text>
+<text x="25" y="310">1C Enterprise <tspan class="v">1</tspan></text>
+<text x="164" y="310">Ruby <tspan class="v">1</tspan></text>
+<text x="303" y="310">Vue <tspan class="v">1</tspan></text>
+<text x="25" y="328">HLSL <tspan class="v">1</tspan></text>
+<text x="164" y="328">Yacc <tspan class="v">1</tspan></text>
+<text x="303" y="328">F# <tspan class="v">1</tspan></text>
+<text x="25" y="346">Vim Snippet <tspan class="v">1</tspan></text>
+<text x="164" y="346">ASL <tspan class="v">1</tspan></text>
+<text x="303" y="346">ANTLR <tspan class="v">1</tspan></text>
+<text x="25" y="364">HCL <tspan class="v">1</tspan></text>
+<text x="164" y="364">Objective-C++ <tspan class="v">1</tspan></text>
+<text x="303" y="364">Go <tspan class="v">1</tspan></text>
+<text x="25" y="382">IDL <tspan class="v">1</tspan></text>
+<text x="164" y="382">sed <tspan class="v">1</tspan></text>
+<text x="303" y="382">ActionScript <tspan class="v">1</tspan></text>
+<text x="25" y="400">Lex <tspan class="v">1</tspan></text>
+<text x="164" y="400">NASL <tspan class="v">1</tspan></text>
+<text x="303" y="400">Groff <tspan class="v">1</tspan></text>
+<text x="25" y="418">Awk <tspan class="v">1</tspan></text>
+<text x="164" y="418">Pug <tspan class="v">1</tspan></text>
+<text x="303" y="418">BASIC <tspan class="v">1</tspan></text>
+<text x="25" y="436">Scheme <tspan class="v">1</tspan></text>
+<text x="164" y="436">Vim Script <tspan class="v">1</tspan></text>
+</g>
+<text class="s" x="25" y="462">Each number is how many repositories contain code in that language.</text>
+</svg>
