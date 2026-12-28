@@ -2,8 +2,8 @@
 
 **Software Architect & Tech Lead · .NET/C#**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dlrivada/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/dlrivada)
+[![LinkedIn](./badges/linkedin-0d1415a6.svg)](https://www.linkedin.com/in/dlrivada/)
+[![GitHub](./badges/github-082e28c2.svg)](https://github.com/dlrivada)
 
 ---
 
@@ -27,57 +27,57 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Languages
 
-![C# 14](https://img.shields.io/badge/C%23_14-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![F#](https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
-![XSLT](https://img.shields.io/badge/XSLT-333?style=flat-square)
-![Qlik Script](https://img.shields.io/badge/Qlik_Script-009848?style=flat-square)
-![DAX](https://img.shields.io/badge/DAX-333?style=flat-square)
+![C# 14](./badges/c-sharp-14-9b0e8235.svg)
+![TypeScript](./badges/typescript-e02e15ef.svg)
+![JavaScript](./badges/javascript-9c3bed52.svg)
+![T-SQL](./badges/t-sql-64513eda.svg)
+![PL/SQL](./badges/pl-sql-c0df6604.svg)
+![HTML5](./badges/html5-3f03689b.svg)
+![CSS3](./badges/css3-06f62fcf.svg)
+![Python](./badges/python-6af2d50d.svg)
+![Java](./badges/java-00234118.svg)
+![F#](./badges/f-sharp-d22b7578.svg)
+![C/C++](./badges/c-cpp-7f033176.svg)
+![PHP](./badges/php-22ab6771.svg)
+![VB.NET](./badges/vbdotnet-48dcc5d0.svg)
+![PowerShell](./badges/powershell-92cd7f69.svg)
+![XSLT](./badges/xslt-71ddac3c.svg)
+![Qlik Script](./badges/qlik-script-5ec942d3.svg)
+![DAX](./badges/dax-b9879c35.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Frameworks & Runtimes
 
-![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![LanguageExt](https://img.shields.io/badge/LanguageExt-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Web API](https://img.shields.io/badge/ASP.NET_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WCF](https://img.shields.io/badge/WCF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Xamarin.Forms](https://img.shields.io/badge/Xamarin.Forms-3498DB?style=flat-square)
-![.NET Aspire](https://img.shields.io/badge/.NET_Aspire-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white)
-![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square)
-![Knockout](https://img.shields.io/badge/Knockout-333?style=flat-square)
-![Highcharts](https://img.shields.io/badge/Highcharts-333?style=flat-square)
-![Pug](https://img.shields.io/badge/Pug-333?style=flat-square)
-![MediatR](https://img.shields.io/badge/MediatR-333?style=flat-square)
-![AutoMapper](https://img.shields.io/badge/AutoMapper-333?style=flat-square)
-![Scrutor](https://img.shields.io/badge/Scrutor-333?style=flat-square)
-![Autofac](https://img.shields.io/badge/Autofac-333?style=flat-square)
-![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=flat-square)
+![.NET 10](./badges/dotnet-10-7695ac89.svg)
+![ASP.NET Core](./badges/aspdotnet-core-c7444188.svg)
+![Blazor](./badges/blazor-f16aa79b.svg)
+![Node.js](./badges/node-js-505e4177.svg)
+![NestJS](./badges/nestjs-c4b2c0b7.svg)
+![Angular](./badges/angular-5dfdc92d.svg)
+![React](./badges/react-9c8de859.svg)
+![Bootstrap](./badges/bootstrap-4a5acc2a.svg)
+![jQuery](./badges/jquery-e7f209e2.svg)
+![LanguageExt](./badges/languageext-7160c48b.svg)
+![WordPress](./badges/wordpress-ac54c61f.svg)
+![ASP.NET MVC](./badges/aspdotnet-mvc-063ae8f4.svg)
+![ASP.NET Web API](./badges/aspdotnet-web-api-b5c133b7.svg)
+![SignalR](./badges/signalr-883c56b8.svg)
+![WCF](./badges/wcf-e961ec77.svg)
+![WPF](./badges/wpf-45bcfb1c.svg)
+![Xamarin.Forms](./badges/xamarin-forms-ab4b4db6.svg)
+![.NET Aspire](./badges/dotnet-aspire-d2be0f81.svg)
+![Express](./badges/express-b89053d5.svg)
+![PrimeNG](./badges/primeng-16ff2133.svg)
+![Knockout](./badges/knockout-bf2d60b0.svg)
+![Highcharts](./badges/highcharts-5aca0b13.svg)
+![Pug](./badges/pug-bdcf591b.svg)
+![MediatR](./badges/mediatr-b454ff7e.svg)
+![AutoMapper](./badges/automapper-e965d113.svg)
+![Scrutor](./badges/scrutor-6aefb992.svg)
+![Autofac](./badges/autofac-73fdd36e.svg)
+![MonoGame](./badges/monogame-8f8f9d1a.svg)
 
 </td>
 </tr>
@@ -86,29 +86,29 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Data Access & ORMs
 
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-333?style=flat-square)
-![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Marten](https://img.shields.io/badge/Marten-333?style=flat-square)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-![Entity Framework 6](https://img.shields.io/badge/Entity_Framework_6-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![LINQ to SQL](https://img.shields.io/badge/LINQ_to_SQL-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
-![ODBC / OLE DB](https://img.shields.io/badge/ODBC_%2F_OLE_DB-333?style=flat-square)
+![EF Core](./badges/ef-core-5eca8d79.svg)
+![Dapper](./badges/dapper-6d1a1ec9.svg)
+![ADO.NET](./badges/adodotnet-d0bb35f4.svg)
+![Marten](./badges/marten-4a36b260.svg)
+![TypeORM](./badges/typeorm-94a302a2.svg)
+![Mongoose](./badges/mongoose-a6c12c60.svg)
+![Entity Framework 6](./badges/entity-framework-6-a1c07d68.svg)
+![LINQ to SQL](./badges/linq-to-sql-b169ebcb.svg)
+![Sequelize](./badges/sequelize-cac6260f.svg)
+![ODBC / OLE DB](./badges/odbc-ole-db-8af11895.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Databases
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL Server](./badges/sql-server-fc79172b.svg)
+![PostgreSQL](./badges/postgresql-80a83a6a.svg)
+![MySQL](./badges/mysql-82c9045a.svg)
+![MariaDB](./badges/mariadb-e65fc3cb.svg)
+![Oracle](./badges/oracle-1e2222f7.svg)
+![SQLite](./badges/sqlite-d9baa53c.svg)
+![MongoDB](./badges/mongodb-94847005.svg)
 
 </td>
 </tr>
@@ -117,28 +117,28 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Messaging & Transports
 
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Azure Service Bus](https://img.shields.io/badge/Azure_Service_Bus-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=flat-square&logo=amazonsqs&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Dapr](https://img.shields.io/badge/Dapr-0D2192?style=flat-square&logo=dapr&logoColor=white)
-![Pulsar](https://img.shields.io/badge/Pulsar-188FFF?style=flat-square&logo=apachepulsar&logoColor=white)
+![RabbitMQ](./badges/rabbitmq-e1626c74.svg)
+![Kafka](./badges/kafka-e9a5dc9a.svg)
+![Azure Service Bus](./badges/azure-service-bus-748201a7.svg)
+![Amazon SQS](./badges/amazon-sqs-92ba0dac.svg)
+![NATS](./badges/nats-0e39d43b.svg)
+![MQTT](./badges/mqtt-cd733aa2.svg)
+![gRPC](./badges/grpc-f57d7b02.svg)
+![GraphQL](./badges/graphql-0ff1586a.svg)
+![Dapr](./badges/dapr-d6389627.svg)
+![Pulsar](./badges/pulsar-e512e45a.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Caching
 
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Valkey](https://img.shields.io/badge/Valkey-333?style=flat-square)
-![Dragonfly](https://img.shields.io/badge/Dragonfly-333?style=flat-square)
-![Garnet](https://img.shields.io/badge/Garnet-333?style=flat-square)
-![KeyDB](https://img.shields.io/badge/KeyDB-333?style=flat-square)
-![Memcached](https://img.shields.io/badge/Memcached-333?style=flat-square)
+![Redis](./badges/redis-e5bc3660.svg)
+![Valkey](./badges/valkey-81ea0a97.svg)
+![Dragonfly](./badges/dragonfly-466088a6.svg)
+![Garnet](./badges/garnet-5f95129c.svg)
+![KeyDB](./badges/keydb-7f976cc7.svg)
+![Memcached](./badges/memcached-bbb6d610.svg)
 
 </td>
 </tr>
@@ -147,57 +147,57 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Cloud, DevOps & Tools
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square&logo=azurefunctions&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-2560E0?style=flat-square)
-![Team Foundation Server](https://img.shields.io/badge/Team_Foundation_Server-5C2D91?style=flat-square)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square)
-![Office 365](https://img.shields.io/badge/Office_365-D83B01?style=flat-square)
-![Swagger / NSwag](https://img.shields.io/badge/Swagger_%2F_NSwag-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Compodoc](https://img.shields.io/badge/Compodoc-333?style=flat-square)
-![DataGrip](https://img.shields.io/badge/DataGrip-000?style=flat-square&logo=datagrip&logoColor=white)
+![Azure](./badges/azure-427f2587.svg)
+![Azure Functions](./badges/azure-functions-b44fb2bf.svg)
+![AWS Lambda](./badges/aws-lambda-69843d2f.svg)
+![Docker](./badges/docker-362f4b8a.svg)
+![Kubernetes](./badges/kubernetes-3921e99a.svg)
+![Azure DevOps](./badges/azure-devops-781af46e.svg)
+![GitHub Actions](./badges/github-actions-4abc814b.svg)
+![Git](./badges/git-d2e2890e.svg)
+![Visual Studio](./badges/visual-studio-03f2d12f.svg)
+![VS Code](./badges/vs-code-41f363f7.svg)
+![Azure Pipelines](./badges/azure-pipelines-976ccb5b.svg)
+![Team Foundation Server](./badges/team-foundation-server-079681f2.svg)
+![Docker Compose](./badges/docker-compose-e639e05e.svg)
+![Microsoft Entra ID](./badges/microsoft-entra-id-5226e310.svg)
+![Office 365](./badges/office-365-dafccf7e.svg)
+![Swagger / NSwag](./badges/swagger-nswag-90410dfc.svg)
+![Compodoc](./badges/compodoc-d248846d.svg)
+![DataGrip](./badges/datagrip-c284d52b.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Testing & Quality
 
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)
-![ArchUnitNET](https://img.shields.io/badge/ArchUnitNET-333?style=flat-square)
-![BenchmarkDotNet](https://img.shields.io/badge/BenchmarkDotNet-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white)
-![CodeQL](https://img.shields.io/badge/CodeQL-181717?style=flat-square&logo=github&logoColor=white)
-![NUnit](https://img.shields.io/badge/NUnit-333?style=flat-square)
-![MSTest](https://img.shields.io/badge/MSTest-333?style=flat-square)
-![Moq](https://img.shields.io/badge/Moq-333?style=flat-square)
-![NSubstitute](https://img.shields.io/badge/NSubstitute-333?style=flat-square)
-![FluentAssertions](https://img.shields.io/badge/FluentAssertions-333?style=flat-square)
-![FsCheck](https://img.shields.io/badge/FsCheck-333?style=flat-square)
-![Stryker.NET](https://img.shields.io/badge/Stryker.NET-E74C3C?style=flat-square)
-![Verify](https://img.shields.io/badge/Verify-333?style=flat-square)
-![bUnit](https://img.shields.io/badge/bUnit-333?style=flat-square)
-![NBomber](https://img.shields.io/badge/NBomber-333?style=flat-square)
-![Artillery](https://img.shields.io/badge/Artillery-333?style=flat-square)
-![Gherkin](https://img.shields.io/badge/Gherkin-23D96C?style=flat-square&logo=cucumber&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square)
-![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white)
-![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
-![Husky](https://img.shields.io/badge/Husky-333?style=flat-square)
+![xUnit](./badges/xunit-343ae76c.svg)
+![Jest](./badges/jest-fb062a70.svg)
+![Testcontainers](./badges/testcontainers-7e5c9406.svg)
+![ArchUnitNET](./badges/archunitnet-13c4f469.svg)
+![BenchmarkDotNet](./badges/benchmarkdotnet-2efa2638.svg)
+![SonarCloud](./badges/sonarcloud-f405930e.svg)
+![CodeQL](./badges/codeql-62ddcbb9.svg)
+![NUnit](./badges/nunit-c8fb0859.svg)
+![MSTest](./badges/mstest-22951fb7.svg)
+![Moq](./badges/moq-c84ce0ca.svg)
+![NSubstitute](./badges/nsubstitute-10dad687.svg)
+![FluentAssertions](./badges/fluentassertions-5b33ab59.svg)
+![FsCheck](./badges/fscheck-5d39c25e.svg)
+![Stryker.NET](./badges/strykerdotnet-6ae0f576.svg)
+![Verify](./badges/verify-da136c14.svg)
+![bUnit](./badges/bunit-b81534ff.svg)
+![NBomber](./badges/nbomber-a637c026.svg)
+![Artillery](./badges/artillery-44332903.svg)
+![Gherkin](./badges/gherkin-6cf19c1f.svg)
+![Postman](./badges/postman-9b636481.svg)
+![SonarQube](./badges/sonarqube-9cd5b6a8.svg)
+![OWASP ZAP](./badges/owasp-zap-fb4505e4.svg)
+![Snyk](./badges/snyk-ed210e69.svg)
+![Dependabot](./badges/dependabot-5502d074.svg)
+![ESLint](./badges/eslint-3dddd90e.svg)
+![Prettier](./badges/prettier-162dca15.svg)
+![Husky](./badges/husky-f97ef546.svg)
 
 </td>
 </tr>
@@ -206,34 +206,34 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Observability & Resilience
 
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000?style=flat-square&logo=opentelemetry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Polly](https://img.shields.io/badge/Polly-333?style=flat-square)
-![Hangfire](https://img.shields.io/badge/Hangfire-333?style=flat-square)
-![Quartz.NET](https://img.shields.io/badge/Quartz.NET-333?style=flat-square)
-![FluentValidation](https://img.shields.io/badge/FluentValidation-333?style=flat-square)
-![Serilog](https://img.shields.io/badge/Serilog-333?style=flat-square)
-![Seq](https://img.shields.io/badge/Seq-333?style=flat-square)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-333?style=flat-square)
-![Jaeger](https://img.shields.io/badge/Jaeger-333?style=flat-square)
-![Health Checks](https://img.shields.io/badge/Health_Checks-333?style=flat-square)
+![OpenTelemetry](./badges/opentelemetry-fd8fe28f.svg)
+![Prometheus](./badges/prometheus-8069f285.svg)
+![Polly](./badges/polly-cce5785c.svg)
+![Hangfire](./badges/hangfire-b2115d55.svg)
+![Quartz.NET](./badges/quartzdotnet-2a8463ae.svg)
+![FluentValidation](./badges/fluentvalidation-37f1cd9a.svg)
+![Serilog](./badges/serilog-fbfc42bc.svg)
+![Seq](./badges/seq-2150e851.svg)
+![Grafana](./badges/grafana-f803fb46.svg)
+![Loki](./badges/loki-c0ce62e3.svg)
+![Jaeger](./badges/jaeger-fd0eaab4.svg)
+![Health Checks](./badges/health-checks-7a91bb38.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Security & Compliance
 
-![ABAC](https://img.shields.io/badge/ABAC-333?style=flat-square)
-![RBAC](https://img.shields.io/badge/RBAC-333?style=flat-square)
-![GDPR](https://img.shields.io/badge/GDPR-333?style=flat-square)
-![NIS2](https://img.shields.io/badge/NIS2-333?style=flat-square)
-![EU AI Act](https://img.shields.io/badge/EU_AI_Act-333?style=flat-square)
-![PII masking](https://img.shields.io/badge/PII_masking-333?style=flat-square)
-![Crypto-shredding](https://img.shields.io/badge/Crypto--shredding-333?style=flat-square)
-![OAuth 2.0 / JWT](https://img.shields.io/badge/OAuth_2.0_%2F_JWT-333?style=flat-square)
-![ASP.NET Identity](https://img.shields.io/badge/ASP.NET_Identity-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Passport](https://img.shields.io/badge/Passport-333?style=flat-square)
+![ABAC](./badges/abac-61bedef4.svg)
+![RBAC](./badges/rbac-6a5f08e8.svg)
+![GDPR](./badges/gdpr-6f67e8c5.svg)
+![NIS2](./badges/nis2-d0df3259.svg)
+![EU AI Act](./badges/eu-ai-act-e0ff20bb.svg)
+![PII masking](./badges/pii-masking-dd74dccd.svg)
+![Crypto-shredding](./badges/crypto-shredding-5fe09827.svg)
+![OAuth 2.0 / JWT](./badges/oauth-2-0-jwt-6d24c8e7.svg)
+![ASP.NET Identity](./badges/aspdotnet-identity-4449d27f.svg)
+![Passport](./badges/passport-6459f99b.svg)
 
 </td>
 </tr>
@@ -242,27 +242,27 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### BI, Data & Reporting
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Qlik Sense](https://img.shields.io/badge/Qlik_Sense-009848?style=flat-square&logo=qlik&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![ETL Pipelines](https://img.shields.io/badge/ETL_Pipelines-333?style=flat-square)
-![Excel / VBA](https://img.shields.io/badge/Excel_%2F_VBA-217346?style=flat-square)
-![Big Data](https://img.shields.io/badge/Big_Data-333?style=flat-square)
-![SQL Server Reporting Services](https://img.shields.io/badge/SQL_Server_Reporting_Services-CC2927?style=flat-square)
-![SSAS](https://img.shields.io/badge/SSAS-CC2927?style=flat-square)
-![Business Objects](https://img.shields.io/badge/Business_Objects-333?style=flat-square)
-![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-333?style=flat-square)
-![Incremental Loads](https://img.shields.io/badge/Incremental_Loads-333?style=flat-square)
+![Power BI](./badges/power-bi-98e3d3c4.svg)
+![Qlik Sense](./badges/qlik-sense-f2ed53e6.svg)
+![SSIS](./badges/ssis-46eab59f.svg)
+![ETL Pipelines](./badges/etl-pipelines-33ba9718.svg)
+![Excel / VBA](./badges/excel-vba-fe89c671.svg)
+![Big Data](./badges/big-data-7ece5f86.svg)
+![SQL Server Reporting Services](./badges/sql-server-reporting-services-02d8416c.svg)
+![SSAS](./badges/ssas-412c360a.svg)
+![Business Objects](./badges/business-objects-fad7452e.svg)
+![Data Warehousing](./badges/data-warehousing-f76d2bde.svg)
+![Incremental Loads](./badges/incremental-loads-7cb1035c.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### AI-assisted Development
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-333?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-333?style=flat-square)
+![Claude Code](./badges/claude-code-cd760853.svg)
+![AI Agents](./badges/ai-agents-d38e075d.svg)
+![Ollama](./badges/ollama-10bdfaa3.svg)
+![llama.cpp](./badges/llama-cpp-5c116172.svg)
 
 </td>
 </tr>
@@ -271,25 +271,25 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Integration & Enterprise
 
-![REST](https://img.shields.io/badge/REST-333?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![LDAP](https://img.shields.io/badge/LDAP-333?style=flat-square)
-![XML](https://img.shields.io/badge/XML-333?style=flat-square)
-![IoT](https://img.shields.io/badge/IoT-333?style=flat-square)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![Telematics APIs](https://img.shields.io/badge/Telematics_APIs-333?style=flat-square)
-![FTP / File Exchange](https://img.shields.io/badge/FTP_%2F_File_Exchange-333?style=flat-square)
-![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)
+![REST](./badges/rest-8750a663.svg)
+![OpenAPI](./badges/openapi-095df3cd.svg)
+![LDAP](./badges/ldap-f37190db.svg)
+![XML](./badges/xml-ff64caa2.svg)
+![IoT](./badges/iot-df43f833.svg)
+![Salesforce](./badges/salesforce-4c2c1d8f.svg)
+![Telematics APIs](./badges/telematics-apis-653b0c1c.svg)
+![FTP / File Exchange](./badges/ftp-file-exchange-218decc7.svg)
+![Moodle](./badges/moodle-776fb731.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Networking & Systems
 
-![Cisco CCNA](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![LAN / WAN](https://img.shields.io/badge/LAN_%2F_WAN-333?style=flat-square)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cisco CCNA](./badges/cisco-ccna-e1d0aadc.svg)
+![LAN / WAN](./badges/lan-wan-8999bcb0.svg)
+![Windows Server](./badges/windows-server-1391e170.svg)
+![Linux](./badges/linux-900ab727.svg)
 
 </td>
 </tr>
@@ -298,29 +298,29 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Specialized
 
-![Compiler Design](https://img.shields.io/badge/Compiler_Design-333?style=flat-square)
-![OS / Kernel Programming](https://img.shields.io/badge/OS_%2F_Kernel_Programming-333?style=flat-square)
-![Virtual Reality](https://img.shields.io/badge/Virtual_Reality-333?style=flat-square)
-![Neural Networks](https://img.shields.io/badge/Neural_Networks-333?style=flat-square)
-![Expert Systems](https://img.shields.io/badge/Expert_Systems-333?style=flat-square)
-![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
-![Code Generation (T4, CodeSmith)](https://img.shields.io/badge/Code_Generation_%28T4%2C_CodeSmith%29-333?style=flat-square)
-![CSLA .NET](https://img.shields.io/badge/CSLA_.NET-333?style=flat-square)
-![Irony](https://img.shields.io/badge/Irony-333?style=flat-square)
-![Win32 / NativeAOT](https://img.shields.io/badge/Win32_%2F_NativeAOT-333?style=flat-square)
+![Compiler Design](./badges/compiler-design-df6da0fd.svg)
+![OS / Kernel Programming](./badges/os-kernel-programming-623e6bde.svg)
+![Virtual Reality](./badges/virtual-reality-3403e4af.svg)
+![Neural Networks](./badges/neural-networks-0b8b6ffd.svg)
+![Expert Systems](./badges/expert-systems-1003b12f.svg)
+![UiPath](./badges/uipath-110e766c.svg)
+![Code Generation (T4, CodeSmith)](./badges/code-generation-t4-codesmith-c0d09bbb.svg)
+![CSLA .NET](./badges/csla-dotnet-d2d8849a.svg)
+![Irony](./badges/irony-089a4195.svg)
+![Win32 / NativeAOT](./badges/win32-nativeaot-82ec7bbb.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Maker, Games & 3D
 
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000?style=flat-square&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-![Maya](https://img.shields.io/badge/Maya-37A5CC?style=flat-square&logo=autodeskmaya&logoColor=white)
-![3D Studio](https://img.shields.io/badge/3D_Studio-333?style=flat-square)
-![POV-Ray](https://img.shields.io/badge/POV--Ray-333?style=flat-square)
+![Arduino](./badges/arduino-ee00e0f3.svg)
+![Raspberry Pi](./badges/raspberry-pi-cfd774c0.svg)
+![Unity](./badges/unity-48b8f3c9.svg)
+![Unreal Engine](./badges/unreal-engine-2b37ca65.svg)
+![Maya](./badges/maya-118d6834.svg)
+![3D Studio](./badges/3d-studio-623b88a4.svg)
+![POV-Ray](./badges/pov-ray-33e50c06.svg)
 
 </td>
 </tr>
@@ -329,26 +329,26 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Contact Centre & Enterprise Systems
 
-![Avaya](https://img.shields.io/badge/Avaya-DA291C?style=flat-square)
-![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-333?style=flat-square)
-![PeopleSoft](https://img.shields.io/badge/PeopleSoft-333?style=flat-square)
-![Altitude](https://img.shields.io/badge/Altitude-333?style=flat-square)
-![Siebel](https://img.shields.io/badge/Siebel-333?style=flat-square)
-![Televantage](https://img.shields.io/badge/Televantage-333?style=flat-square)
-![Speech Recognition / IVR](https://img.shields.io/badge/Speech_Recognition_%2F_IVR-333?style=flat-square)
-![Workforce Management](https://img.shields.io/badge/Workforce_Management-333?style=flat-square)
+![Avaya](./badges/avaya-87fde175.svg)
+![BMC Remedy](./badges/bmc-remedy-2aef0923.svg)
+![PeopleSoft](./badges/peoplesoft-512935fc.svg)
+![Altitude](./badges/altitude-b8becee1.svg)
+![Siebel](./badges/siebel-242b7e7d.svg)
+![Televantage](./badges/televantage-74ea5b61.svg)
+![Speech Recognition / IVR](./badges/speech-recognition-ivr-975953b0.svg)
+![Workforce Management](./badges/workforce-management-2f2bdc6d.svg)
 
 </td>
 <td valign="top" width="50%">
 
 ### Embedded, Media & Devices
 
-![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-333?style=flat-square)
-![Professional Video Hardware](https://img.shields.io/badge/Professional_Video_Hardware-333?style=flat-square)
-![Broadcast TV](https://img.shields.io/badge/Broadcast_TV-333?style=flat-square)
-![Access Control Systems](https://img.shields.io/badge/Access_Control_Systems-333?style=flat-square)
-![Windows Mobile](https://img.shields.io/badge/Windows_Mobile-333?style=flat-square)
-![Vehicle Telematics](https://img.shields.io/badge/Vehicle_Telematics-333?style=flat-square)
+![Embedded Systems](./badges/embedded-systems-ecab88d2.svg)
+![Professional Video Hardware](./badges/professional-video-hardware-ebc0c038.svg)
+![Broadcast TV](./badges/broadcast-tv-f76cfde4.svg)
+![Access Control Systems](./badges/access-control-systems-5729348e.svg)
+![Windows Mobile](./badges/windows-mobile-456085a8.svg)
+![Vehicle Telematics](./badges/vehicle-telematics-6fa6261c.svg)
 
 </td>
 </tr>
@@ -356,83 +356,83 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ### Architecture & Practices
 
-![Domain-Driven Design](https://img.shields.io/badge/Domain--Driven_Design-333?style=flat-square)
-![CQRS / Event Sourcing](https://img.shields.io/badge/CQRS_%2F_Event_Sourcing-333?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-333?style=flat-square)
-![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-333?style=flat-square)
-![Event-Driven Architecture](https://img.shields.io/badge/Event--Driven_Architecture-333?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-333?style=flat-square)
-![Modular Monolith](https://img.shields.io/badge/Modular_Monolith-333?style=flat-square)
-![Railway Oriented Programming](https://img.shields.io/badge/Railway_Oriented_Programming-333?style=flat-square)
-![Functional Programming](https://img.shields.io/badge/Functional_Programming-333?style=flat-square)
-![Saga](https://img.shields.io/badge/Saga-333?style=flat-square)
-![Outbox / Inbox](https://img.shields.io/badge/Outbox_%2F_Inbox-333?style=flat-square)
-![Strangler Fig](https://img.shields.io/badge/Strangler_Fig-333?style=flat-square)
-![Multi-tenancy](https://img.shields.io/badge/Multi--tenancy-333?style=flat-square)
-![Sharding](https://img.shields.io/badge/Sharding-333?style=flat-square)
-![CDC](https://img.shields.io/badge/CDC-333?style=flat-square)
-![ADRs](https://img.shields.io/badge/ADRs-333?style=flat-square)
-![Architecture Testing](https://img.shields.io/badge/Architecture_Testing-333?style=flat-square)
-![TDD](https://img.shields.io/badge/TDD-333?style=flat-square)
-![Clean Code](https://img.shields.io/badge/Clean_Code-333?style=flat-square)
-![Code Review](https://img.shields.io/badge/Code_Review-333?style=flat-square)
-![Pair Programming](https://img.shields.io/badge/Pair_Programming-333?style=flat-square)
-![MVC](https://img.shields.io/badge/MVC-333?style=flat-square)
-![SOA](https://img.shields.io/badge/SOA-333?style=flat-square)
-![UML](https://img.shields.io/badge/UML-333?style=flat-square)
-![Agile / Scrum](https://img.shields.io/badge/Agile_%2F_Scrum-333?style=flat-square)
-![Anti-Corruption Layer](https://img.shields.io/badge/Anti--Corruption_Layer-333?style=flat-square)
-![Contract-first APIs](https://img.shields.io/badge/Contract--first_APIs-333?style=flat-square)
-![Repository / Unit of Work](https://img.shields.io/badge/Repository_%2F_Unit_of_Work-333?style=flat-square)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-333?style=flat-square)
-![Idempotency](https://img.shields.io/badge/Idempotency-333?style=flat-square)
-![Feature Folders](https://img.shields.io/badge/Feature_Folders-333?style=flat-square)
-![Property-based Testing](https://img.shields.io/badge/Property--based_Testing-333?style=flat-square)
-![Mutation Testing](https://img.shields.io/badge/Mutation_Testing-333?style=flat-square)
-![Load Testing](https://img.shields.io/badge/Load_Testing-333?style=flat-square)
+![Domain-Driven Design](./badges/domain-driven-design-0c56f810.svg)
+![CQRS / Event Sourcing](./badges/cqrs-event-sourcing-4d594d51.svg)
+![Clean Architecture](./badges/clean-architecture-3150cf48.svg)
+![Hexagonal Architecture](./badges/hexagonal-architecture-120741cd.svg)
+![Event-Driven Architecture](./badges/event-driven-architecture-a1f7ccfb.svg)
+![Microservices](./badges/microservices-40b0e0cd.svg)
+![Modular Monolith](./badges/modular-monolith-2bb0dc97.svg)
+![Railway Oriented Programming](./badges/railway-oriented-programming-d6baf029.svg)
+![Functional Programming](./badges/functional-programming-4e8c7f4a.svg)
+![Saga](./badges/saga-bb8204bd.svg)
+![Outbox / Inbox](./badges/outbox-inbox-5eb88661.svg)
+![Strangler Fig](./badges/strangler-fig-0610ce89.svg)
+![Multi-tenancy](./badges/multi-tenancy-8fc7269f.svg)
+![Sharding](./badges/sharding-3307b910.svg)
+![CDC](./badges/cdc-324fcef4.svg)
+![ADRs](./badges/adrs-63b52210.svg)
+![Architecture Testing](./badges/architecture-testing-2df489e4.svg)
+![TDD](./badges/tdd-3560ad99.svg)
+![Clean Code](./badges/clean-code-bcc5a469.svg)
+![Code Review](./badges/code-review-f480f3ba.svg)
+![Pair Programming](./badges/pair-programming-3bb5b683.svg)
+![MVC](./badges/mvc-eb7e6e4e.svg)
+![SOA](./badges/soa-c101fb06.svg)
+![UML](./badges/uml-f20e23bd.svg)
+![Agile / Scrum](./badges/agile-scrum-95f5ab15.svg)
+![Anti-Corruption Layer](./badges/anti-corruption-layer-fe68baeb.svg)
+![Contract-first APIs](./badges/contract-first-apis-2f4a2e94.svg)
+![Repository / Unit of Work](./badges/repository-unit-of-work-30f8ca73.svg)
+![Design Patterns](./badges/design-patterns-e3d87087.svg)
+![Idempotency](./badges/idempotency-be169355.svg)
+![Feature Folders](./badges/feature-folders-4f511a99.svg)
+![Property-based Testing](./badges/property-based-testing-b2f028a1.svg)
+![Mutation Testing](./badges/mutation-testing-19fb66a2.svg)
+![Load Testing](./badges/load-testing-cfcef894.svg)
 
 <details>
 <summary><b>Legacy &amp; Early Career</b> — the tools I grew up with</summary>
 
-![Visual Basic](https://img.shields.io/badge/Visual_Basic-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP Classic](https://img.shields.io/badge/ASP_Classic-333?style=flat-square)
-![COM+](https://img.shields.io/badge/COM%2B-333?style=flat-square)
-![SOAP](https://img.shields.io/badge/SOAP-333?style=flat-square)
-![Exchange](https://img.shields.io/badge/Exchange-0078D4?style=flat-square&logo=microsoftexchange&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
-![Dynamics CRM](https://img.shields.io/badge/Dynamics_CRM-002050?style=flat-square&logo=microsoft&logoColor=white)
-![CRM Onyx](https://img.shields.io/badge/CRM_Onyx-333?style=flat-square)
-![Oracle Financials](https://img.shields.io/badge/Oracle_Financials-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Sybase](https://img.shields.io/badge/Sybase-333?style=flat-square)
-![Progress 4GL / OpenEdge](https://img.shields.io/badge/Progress_4GL_%2F_OpenEdge-333?style=flat-square)
-![Crystal Reports](https://img.shields.io/badge/Crystal_Reports-333?style=flat-square)
-![Lotus 1-2-3](https://img.shields.io/badge/Lotus_1--2--3-333?style=flat-square)
-![dBase III / IV](https://img.shields.io/badge/dBase_III_%2F_IV-333?style=flat-square)
-![Clipper](https://img.shields.io/badge/Clipper-333?style=flat-square)
-![Turbo Pascal](https://img.shields.io/badge/Turbo_Pascal-333?style=flat-square)
-![COBOL](https://img.shields.io/badge/COBOL-333?style=flat-square)
-![Oberon](https://img.shields.io/badge/Oberon-333?style=flat-square)
-![ASM x86](https://img.shields.io/badge/ASM_x86-333?style=flat-square)
-![ASM Z80](https://img.shields.io/badge/ASM_Z80-333?style=flat-square)
-![GW-BASIC](https://img.shields.io/badge/GW--BASIC-333?style=flat-square)
-![BASIC](https://img.shields.io/badge/BASIC-333?style=flat-square)
-![MS-DOS Batch](https://img.shields.io/badge/MS--DOS_Batch-333?style=flat-square)
-![CGI in C](https://img.shields.io/badge/CGI_in_C-333?style=flat-square)
-![Dreamweaver](https://img.shields.io/badge/Dreamweaver-333?style=flat-square)
-![Flash / ActionScript](https://img.shields.io/badge/Flash_%2F_ActionScript-333?style=flat-square)
-![ASP.NET WebForms](https://img.shields.io/badge/ASP.NET_WebForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Microsoft DNA](https://img.shields.io/badge/Microsoft_DNA-333?style=flat-square)
-![Vignette](https://img.shields.io/badge/Vignette-333?style=flat-square)
-![Tcl/Tk](https://img.shields.io/badge/Tcl%2FTk-333?style=flat-square)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Gtk+](https://img.shields.io/badge/Gtk%2B-7FE719?style=flat-square&logo=gtk&logoColor=black)
-![Visual SourceSafe](https://img.shields.io/badge/Visual_SourceSafe-333?style=flat-square)
-![Rational Rose](https://img.shields.io/badge/Rational_Rose-333?style=flat-square)
-![Windows Vista Gadgets](https://img.shields.io/badge/Windows_Vista_Gadgets-333?style=flat-square)
-![BeOS](https://img.shields.io/badge/BeOS-333?style=flat-square)
-![QNX](https://img.shields.io/badge/QNX-333?style=flat-square)
-![ZX Spectrum](https://img.shields.io/badge/ZX_Spectrum-333?style=flat-square)
-![Amstrad CPC 464](https://img.shields.io/badge/Amstrad_CPC_464-333?style=flat-square)
+![Visual Basic](./badges/visual-basic-76b2c83a.svg)
+![ASP Classic](./badges/asp-classic-4bf5b91f.svg)
+![COM+](./badges/com-plus-a240a208.svg)
+![SOAP](./badges/soap-aac2a164.svg)
+![Exchange](./badges/exchange-61642875.svg)
+![SharePoint](./badges/sharepoint-1caf644b.svg)
+![Dynamics CRM](./badges/dynamics-crm-6516d5e3.svg)
+![CRM Onyx](./badges/crm-onyx-8e9ec318.svg)
+![Oracle Financials](./badges/oracle-financials-56250e11.svg)
+![Sybase](./badges/sybase-275e613c.svg)
+![Progress 4GL / OpenEdge](./badges/progress-4gl-openedge-bc8e888c.svg)
+![Crystal Reports](./badges/crystal-reports-287fd7f6.svg)
+![Lotus 1-2-3](./badges/lotus-1-2-3-6ae85343.svg)
+![dBase III / IV](./badges/dbase-iii-iv-4f13c538.svg)
+![Clipper](./badges/clipper-c0d09e05.svg)
+![Turbo Pascal](./badges/turbo-pascal-21c8382c.svg)
+![COBOL](./badges/cobol-9e8c81a2.svg)
+![Oberon](./badges/oberon-22272ee7.svg)
+![ASM x86](./badges/asm-x86-8e25c054.svg)
+![ASM Z80](./badges/asm-z80-739f11a0.svg)
+![GW-BASIC](./badges/gw-basic-bb1ab502.svg)
+![BASIC](./badges/basic-d474d0ef.svg)
+![MS-DOS Batch](./badges/ms-dos-batch-a26a60d8.svg)
+![CGI in C](./badges/cgi-in-c-2847516a.svg)
+![Dreamweaver](./badges/dreamweaver-e75466bd.svg)
+![Flash / ActionScript](./badges/flash-actionscript-ec44fa3c.svg)
+![ASP.NET WebForms](./badges/aspdotnet-webforms-2d0ceb3f.svg)
+![Microsoft DNA](./badges/microsoft-dna-ba26d9e0.svg)
+![Vignette](./badges/vignette-a435f8c8.svg)
+![Tcl/Tk](./badges/tcl-tk-9967462c.svg)
+![Qt](./badges/qt-c04ff34f.svg)
+![Gtk+](./badges/gtk-plus-c81f7162.svg)
+![Visual SourceSafe](./badges/visual-sourcesafe-e2f4b84a.svg)
+![Rational Rose](./badges/rational-rose-eef79dcc.svg)
+![Windows Vista Gadgets](./badges/windows-vista-gadgets-93fc4163.svg)
+![BeOS](./badges/beos-99778bd6.svg)
+![QNX](./badges/qnx-33bf8ca4.svg)
+![ZX Spectrum](./badges/zx-spectrum-43146429.svg)
+![Amstrad CPC 464](./badges/amstrad-cpc-464-b5010c46.svg)
 
 </details>
 
@@ -467,9 +467,9 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 Build regulation-ready .NET 10 applications with **Railway Oriented Programming** and CQRS: explicit error handling, compliance out of the box, reliable messaging and full observability.
 
-![C#](https://img.shields.io/badge/C%23_14-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![License](https://img.shields.io/github/license/dlrivada/Encina?style=flat-square)
+![C#](./badges/c-sharp-14-9b0e8235.svg)
+![.NET 10](./badges/dotnet-10-7695ac89.svg)
+![License](./badges/license-675bf7d3.svg)
 
 **Key features:**
 
@@ -569,10 +569,10 @@ Build regulation-ready .NET 10 applications with **Railway Oriented Programming*
 
 ### Certifications & Training
 
-![Microsoft](https://img.shields.io/badge/MCSA_Web_Applications-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Microsoft_Specialist_HTML5%2C_JavaScript_%26_CSS3-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft](https://img.shields.io/badge/MCP-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_CCNA_training-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Microsoft](./badges/microsoft-ceb67e2b.svg)
+![Microsoft](./badges/microsoft-f5c2deba.svg)
+![Microsoft](./badges/microsoft-ecef578d.svg)
+![Cisco](./badges/cisco-17412be4.svg)
 
 ---
 
