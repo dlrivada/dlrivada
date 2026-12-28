@@ -448,7 +448,7 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 - Huge, intricate `.bat` files, and CGI programs in C bringing the first websites to life.
 - 3D before it was easy (POV-Ray, Maya, 3D Studio), and games with Unity and Unreal.
 - Microcontrollers, Arduino and Raspberry Pi.
-- A compiler written step by step in C#, emitting assembly, with a learning notebook alongside.
+- A compiler written step by step in C#, with a learning notebook alongside: it interprets arithmetic and has taken its first step towards emitting assembly.
 - A toy Rust-like language, with a grammar written in C# on top of Irony.
 - On my list: ten low-level mini-projects in modern C# (PE parser, disk explorer, emulator, bare-metal boot).
 - BeOS and QNX, as a user.
@@ -457,7 +457,7 @@ Open to Software Architect / Tech Lead roles, remote or hybrid from Madrid.
 
 ---
 
-## Featured Project
+## Featured Projects
 
 <table>
 <tr>
@@ -483,6 +483,13 @@ Build regulation-ready .NET 10 applications with **Railway Oriented Programming*
 </td>
 </tr>
 </table>
+
+### Frozen on purpose
+
+Two repositories kept as they were. Each one tells a story with a date:
+
+- **[workforce-vacation-manager](https://github.com/dlrivada/workforce-vacation-manager)**: a technology comparison from October and November 2025. One problem, booking vacation slots under concurrent load, solved three times: a baseline that is flawed on purpose and two correct solutions, in Node.js and in .NET 10.
+- **[prueba_tecnica_net](https://github.com/dlrivada/prueba_tecnica_net)**: a take-home technical test, as I delivered it on 2 March 2024. A .NET 8 service with DDD and CQRS, and a README that says what I prioritised with a short deadline and what that left out.
 
 ---
 
